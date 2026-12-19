@@ -1,105 +1,73 @@
 <div align="center">
 
-# Parth Panchal — Portfolio
+<img src="docs/banner.svg" alt="Parth Panchal — Full-Stack Developer · Real-Time Systems · AI Integration" width="100%"/>
 
-**Full-Stack Developer · Real-Time Systems · AI Integration**
+<br/>
 
-[**Live site**](https://portfolio-gamma-six-aslwh7axxl.vercel.app) · [LinkedIn](https://www.linkedin.com/in/parth-panchal-a3a309366/) · [GitHub](https://github.com/PARTHPANCHAL3656) · [Download CV](Parth_Panchal_CV.pdf)
-
-![Portfolio preview](docs/preview.png)
+**[ Live site ](https://portfolio-gamma-six-aslwh7axxl.vercel.app)** &nbsp;·&nbsp; **[ CV ↓ ](Parth_Panchal_CV.pdf)** &nbsp;·&nbsp; **[ LinkedIn ](https://www.linkedin.com/in/parth-panchal-a3a309366/)** &nbsp;·&nbsp; **[ Email ](mailto:parthpanchal.10000@gmail.com)**
 
 </div>
 
----
+<br/>
 
-## About
+<img src="docs/terminal.svg" alt="Terminal: whoami, ls ~/shipped, cat ~/now.txt" width="100%"/>
 
-The personal portfolio of Parth Panchal, a B.Tech CSE student at KPGU, Vadodara. It brings together the projects, credentials and CV in one place:
+<br/>
 
-- **Spice Garden** — restaurant management and POS platform, live for a real client (solo build)
-- **YUGEN** — Dockerised microservices e-commerce app, built as team lead of 5 during the WeIntern internship
-- **CommentASAP** — AI documentation generator and comment remover, published on the VS Code Marketplace
-- **IdeaVerdict** — AI startup-idea validator built in 48 hours at OceanLab × CHARUSAT Hacks 2026
-- Expense Tracker (installable PWA) and MaxPrompt (prompt-engineering platform)
+## Shipped
 
-## Sections
+| | What it is | |
+|---|---|---|
+| **Spice Garden** | Restaurant management + POS, live for a real client. QR ordering, kitchen flow, GST invoices, real-time sync, 80 mm receipt printing. Solo. | `React 19` `Node` `MongoDB` `Socket.IO` |
+| **YUGEN** | Clothing e-commerce on microservices. Team of 5, I led it and owned the database design. | [live](https://clothing-ecommerce-five-pi.vercel.app) · [code](https://github.com/khushi897920-lang/clothing-ecommerce) |
+| **CommentASAP** | VS Code extension: AI docs generator + AST-based comment remover. Keys never leave your machine. | [marketplace](https://marketplace.visualstudio.com/items?itemName=PARTHPANCHAL3656.commentasap) · [code](https://github.com/PARTHPANCHAL3656/CommentASAP) |
+| **IdeaVerdict** | AI startup-idea validator, built in 48 h at OceanLab × CHARUSAT Hacks 2026. | [live](https://idea-verdict.vercel.app) · [code](https://github.com/PARTHPANCHAL3656/IdeaVerdict) |
 
-| # | Section | What's in it |
-|---|---------|--------------|
-| – | Hero | Headline, summary and key numbers |
-| 01 | Profile | Story, interests, favourite AI tools, **Download CV** button |
-| 02 | Work | Featured projects with metrics, tech stack and live/code links |
-| 03 | Technical | Skills grouped by Frontend, Backend & Data, Testing/Learning & AI, with level tags |
-| 04 | Credentials | Certificates, each opening its PDF in an in-page viewer |
-| 05 | Resume | CV summary with PDF download and open-in-tab |
-| – | Contact | Social links, copy-email button, and a mail form |
+<br/>
 
-## Tech
+<img src="docs/loadtest.svg" alt="Spice Garden load test: data transfer -93%, invoice load -78%, DB ops -40%, CPU -56%, HTTP requests -33%" width="100%"/>
 
-A single static page. There is no framework, no build step and no dependencies.
+<br/>
 
-- **HTML / CSS / vanilla JavaScript** in one `index.html`
-- **Fonts:** Playfair Display, Lora, JetBrains Mono and Manrope via Google Fonts
-- **Custom touches:** animated cursor, scroll-reveal via `IntersectionObserver`, eased smooth-scroll, and a PDF modal for certificates
-- **Responsive:** breakpoints at 900px and 640px, tested down to phone widths
+## This repo
 
-## Repository layout
+The portfolio itself is one static `index.html`. There is no framework, no build step and no dependencies, and it is hosted on Vercel.
 
 ```
-Portfolio/
-├── index.html                 # the entire site (HTML + CSS + JS)
-├── PFP.jpg                    # profile picture
-├── Parth_Panchal_CV.pdf       # CV served by the download buttons
-├── *.pdf                      # certificate files opened by the cert viewer
-├── docs/preview.png           # screenshot used in this README
-└── README.md
+index.html              the whole site: HTML + CSS + JS
+Parth_Panchal_CV.pdf    served by the Download CV buttons
+*.pdf                   certificates, opened in the in-page viewer
+docs/*.svg              the animated graphics above (hand-built, no external services)
 ```
-
-## Run locally
-
-No install is needed. Any static server works:
 
 ```bash
-git clone https://github.com/PARTHPANCHAL3656/Portfolio.git
-cd Portfolio
-python3 -m http.server 8000
-# open http://localhost:8000
+git clone https://github.com/PARTHPANCHAL3656/Portfolio && cd Portfolio
+python3 -m http.server 8000      # → http://localhost:8000
 ```
 
-> Opening `index.html` directly with `file://` shows the page, but the certificate viewer and CV download behave best over HTTP.
+<details>
+<summary><b>Editing notes</b> (for future me)</summary>
 
-## Maintaining it
+<br/>
 
-**Update the CV.** Replace `Parth_Panchal_CV.pdf` and keep the same filename. Both download buttons pick it up, and the "Updated …" label in the Resume section is plain text in `index.html`.
+**New CV:** overwrite `Parth_Panchal_CV.pdf` (same filename). Update the "Updated …" label in the `#resume` section.
 
-**Add a certificate.**
-1. Put the PDF in the repo root.
-2. Copy an existing `cert-card` block in the `#certs` section.
-3. Point its `onclick="openCert('Title','File name.pdf')"` at the new file and update the `NN / NN` counters.
+**New certificate:** drop the PDF in the repo root, copy a `cert-card` block in `#certs`, point its `openCert('Title','File.pdf')` at the file, and fix the `NN / NN` counters.
 
-**Change a skill level.** In the `#stack` section each row uses a level class that must match its label:
+**Skill tags:** the colour class has to match the label, or the tag renders with the wrong colour.
 
 | Label | Class |
-|-------|-------|
+|---|---|
 | Proficient | `lv-pro` |
 | Intermediate | `lv-mid` |
 | Learning | `lv-new` |
 
-```html
-<li class="sk-item"><span class="sk-name">React</span><span class="sk-lvl lv-pro">Proficient</span></li>
-```
+**New project:** copy a `feat-card` (featured) or `p-card` (grid) block in `#projects`.
 
-**Add a project.** Copy a `feat-card` (featured) or `p-card` (grid) block in the `#projects` section.
+**The SVGs** are plain SVG with SMIL animation, so they run inside a GitHub README with no JavaScript. Edit the text directly in `docs/*.svg`.
 
-## Deployment
+</details>
 
-The site is deployed on **Vercel** as a static site with no build command. Pushing to `main` redeploys it. It also works as-is on GitHub Pages or Cloudflare Pages, because every asset path is relative.
+<br/>
 
-## Contact
-
-**Parth Panchal** · Vadodara, Gujarat, India
-📧 parthpanchal.10000@gmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/parth-panchal-a3a309366/) · 🐙 [GitHub](https://github.com/PARTHPANCHAL3656)
-
----
-
-<sub>If it ships, it counts.™</sub>
+<div align="center"><sub>Vadodara, India &nbsp;·&nbsp; If it ships, it counts.™</sub></div>
