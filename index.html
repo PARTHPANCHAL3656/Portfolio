@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Parth Panchal — Builder · AI Engineer</title>
+  <title>Parth Panchal — Full-Stack Developer · Real-Time Systems · AI Integration</title>
+  <meta name="description" content="Parth Panchal — B.Tech CSE student and full-stack developer in Vadodara. Built a live restaurant POS platform solo, led a team of 5 on a Dockerised microservices e-commerce app, published a VS Code extension."/>
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Lora:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@400;500;700&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet"/>
@@ -73,7 +74,7 @@
     .hero-kicker::before { content:''; width:28px; height:1px; background:var(--accent); }
     .hero-name { font-family:'Playfair Display',serif; font-size:clamp(60px,9vw,120px); font-weight:900; line-height:0.92; letter-spacing:-0.035em; color:var(--white); margin-bottom:36px; opacity:0; animation:riseUp .95s ease .35s forwards; }
     .hero-name span { display:block; }
-    .hero-name .accent-dot { color:var(--accent); }
+    .hero-name .accent-dot { color:var(--accent); display:inline; }
     .hero-bio { font-family:'Lora',serif; font-size:clamp(14px,1.3vw,17px); font-weight:400; line-height:1.85; color:var(--muted-2); max-width:480px; margin-bottom:60px; opacity:0; animation:riseUp .8s ease .5s forwards; }
     .hero-bio strong { color:var(--text); font-weight:600; }
     .hero-stats { display:flex; align-items:center; gap:0; flex-wrap:wrap; opacity:0; animation:riseUp .8s ease .65s forwards; }
@@ -191,6 +192,9 @@
     .cert-card:hover .cert-open { color:var(--accent); }
     .cert-open::before { content:''; width:24px; height:1px; background:currentColor; transition:width .25s; }
     .cert-card:hover .cert-open::before { width:40px; }
+
+    .cert-filler { background:var(--bg); }
+    @media(max-width:640px){ .cert-filler{ display:none; } }
 
     /* CERT MODAL */
     .cert-modal-bg { display:none; position:fixed; inset:0; z-index:1000; background:rgba(0,0,0,.92); backdrop-filter:blur(12px); align-items:center; justify-content:center; padding:40px 20px; }
@@ -337,23 +341,22 @@
     </div>
   </div>
   <div class="hero-ghost">PANCHAL</div>
-  <span class="hero-kicker">Builder · AI Engineer · Prompt Architect</span>
+  <span class="hero-kicker">Full-Stack Developer · Real-Time Systems · AI Integration</span>
   <h1 class="hero-name">
     <span>Parth</span>
     <span>Panchal<span class="accent-dot">.</span></span>
   </h1>
   <p class="hero-bio">
-    First-year BTech CSE at KPGU, Vadodara.
-    <strong>I don't wait for semesters</strong> to teach me what matters —
-    I ship real products with real users at near-zero cost,
-    and document everything publicly.
+    B.Tech CSE at KPGU, Vadodara. <strong>Zero to shipping production-style software in about 1.5 years</strong> —
+    a restaurant POS live for a real client, a Dockerised microservices app led as a team of 5,
+    and a published VS Code extension.
   </p>
   <div class="hero-stats">
-    <div class="stat"><span class="stat-val">18</span><span class="stat-lbl">Age</span></div>
-    <div class="stat"><span class="stat-val">ENTP-A</span><span class="stat-lbl">MBTI</span></div>
-    <div class="stat"><span class="stat-val">118</span><span class="stat-lbl">IQ</span></div>
+    <div class="stat"><span class="stat-val">589</span><span class="stat-lbl">GitHub Contribs · 1 yr</span></div>
+    <div class="stat"><span class="stat-val">98</span><span class="stat-lbl">Mobile Lighthouse</span></div>
+    <div class="stat"><span class="stat-val">260+</span><span class="stat-lbl">Backend Tests</span></div>
+    <div class="stat"><span class="stat-val">1st</span><span class="stat-lbl">India Space Week · AI</span></div>
     <div class="stat"><span class="stat-val">Vadodara</span><span class="stat-lbl">Base</span></div>
-    <div class="stat"><span class="stat-val">9.1</span><span class="stat-lbl">CGPA</span></div>
   </div>
   <div class="scroll-hint"><span>Scroll</span><div class="scroll-bar"></div></div>
 </section>
@@ -361,14 +364,14 @@
 <!-- ACH STRIP -->
 <div class="ach-strip">
   <span class="ach-label">Domains →</span>
-  <span class="ach-tag">Solo Builder</span>
-  <span class="ach-tag">UI / UX</span>
-  <span class="ach-tag">AI Engineering</span>
-  <span class="ach-tag">Prompt Engineer</span>
-  <span class="ach-tag">Frontend Dev</span>
+  <span class="ach-tag">Full-Stack Dev</span>
+  <span class="ach-tag">Real-Time Systems</span>
+  <span class="ach-tag">Backend &amp; Databases</span>
+  <span class="ach-tag">AI Integration</span>
+  <span class="ach-tag">Load Testing</span>
+  <span class="ach-tag">Team Lead</span>
   <span class="ach-tag">VS Code Extensions</span>
-  <span class="ach-tag">Leadership</span>
-  <span class="ach-tag">LinkedIn Creator</span>
+  <span class="ach-tag">Technical Docs</span>
 </div>
 
 <!-- BIO -->
@@ -377,8 +380,8 @@
   <h2 class="s-heading reveal">My Story.</h2>
   <div class="bio-grid">
     <div class="bio-copy reveal">
-      <p>The world isn't waiting for anyone to be ready. I never was either. While most of my peers were still adjusting to college life, I was shipping products — <strong>real ones, with real users, zero budget, zero team.</strong></p>
-      <p>I'm a Gujarati builder at the intersection of frontend development, AI engineering, and prompt architecture. The drive to build runs deeper than any course syllabus ever could. Being Gujarati comes with a certain default setting: if there's a problem, you solve it. If there's a gap, you fill it.</p>
+      <p>The world isn't waiting for anyone to be ready. I never was either. While most of my peers were still adjusting to college life, I was shipping products — <strong>a restaurant platform running for a real client, a team-built microservices store, a published VS Code extension.</strong></p>
+      <p>I'm a Gujarati builder working across full-stack development, real-time systems, databases, and AI integration — and I lead small teams, listen well, and give a group direction. The drive to build runs deeper than any course syllabus ever could. Being Gujarati comes with a certain default setting: if there's a problem, you solve it. If there's a gap, you fill it.</p>
       <blockquote class="bio-blockquote">"I became a builder instead of becoming a user."</blockquote>
       <p>Anti-gatekeeping by default. If I figured something out, I share it — no preamble, no padding, just the raw thing. That's how ecosystems actually grow.</p>
       <p>After school, I worked on myself too: became an extrovert, prioritized communication, read books, hit the gym. <strong>Soft skills aren't secondary — they're the multiplier.</strong> The degree is context, not the destination. The real curriculum is what I ship between semesters.</p>
@@ -422,12 +425,12 @@
 <div class="now-strip">
   <h3>Currently Into →</h3>
   <div class="now-items">
-    <span class="now-item">Vanilla JS / React.js / Next.js</span>
-    <span class="now-item">Claude API · OpenRouter</span>
-    <span class="now-item">GitHub · Vercel · Supabase</span>
-    <span class="now-item">AI Engineering</span>
-    <span class="now-item">VS Code Extensions</span>
-    <span class="now-item">Systems &amp; Automations</span>
+    <span class="now-item">React · Next.js · Node.js</span>
+    <span class="now-item">Docker · CI/CD · Microservices</span>
+    <span class="now-item">Socket.IO · Real-Time</span>
+    <span class="now-item">Locust Load Testing</span>
+    <span class="now-item">LLM APIs · MCP</span>
+    <span class="now-item">Local 4-bit Quantised LLMs</span>
   </div>
 </div>
 
@@ -438,9 +441,82 @@
     <h2 class="s-heading reveal">Projects.</h2>
   </div>
 
-  <!-- 1 — CommentASAP FEATURED -->
+  <!-- 1 — Spice Garden FEATURED -->
   <div class="feat-card reveal">
-    <span class="feat-badge">Featured — VS Code Extension · #1 on Marketplace</span>
+    <span class="feat-badge">Featured — Live for a Real Restaurant Client · Solo</span>
+    <div class="feat-inner">
+      <div>
+        <h3 class="p-title">Spice Garden</h3>
+        <p class="p-desc">
+          A complete restaurant management and POS platform, built solo in 3 months for a real restaurant (client details confidential). QR table ordering, staff POS counter, kitchen flow, tables, reservations, takeout, GST invoices, and sales analytics with Excel/PDF export — all running live.
+        </p>
+        <p class="p-tech-note">
+          Socket.IO pushes live updates across customer, kitchen, and staff screens. Role-based access (Owner / Manager / Staff), authenticated sessions, sign-in activity logs, and a client-side security review. Bills and kitchen tickets print straight to 80 mm receipt printers with no print dialog, plus one-click reprint. Load-tested with Locust against a MongoDB Atlas backend to find the real bandwidth and query bottlenecks, then fixed them with payload slimming and a frontend refresh scheduler — HTTP requests down 33% and every 429 error gone. Mobile Lighthouse 98 (1.8s LCP) via SSR prerendering, 260+ automated backend tests, and client-facing docs (staff support guide, printer setup guide).
+        </p>
+        <div class="p-tags">
+          <span class="ptag">React 19</span>
+          <span class="ptag">Vite</span>
+          <span class="ptag">Tailwind v4</span>
+          <span class="ptag">Node / Express</span>
+          <span class="ptag">MongoDB Atlas</span>
+          <span class="ptag">Socket.IO</span>
+          <span class="ptag">Cloudinary</span>
+          <span class="ptag">RBAC</span>
+          <span class="ptag">Locust</span>
+        </div>
+        <div class="p-nums">
+          <div class="p-num"><strong>−93%</strong><span>Data Transfer</span></div>
+          <div class="p-num"><strong>6.3s → 1.4s</strong><span>Invoice Load</span></div>
+          <div class="p-num"><strong>−56%</strong><span>Server CPU</span></div>
+          <div class="p-num"><strong>803 → 482</strong><span>DB Ops / Order</span></div>
+          <div class="p-num"><strong>98</strong><span>Mobile Lighthouse</span></div>
+          <div class="p-num"><strong>260+</strong><span>Backend Tests</span></div>
+        </div>
+        <p class="feat-quote">"I didn't guess at performance — I load-tested it, found the bottlenecks, and measured every fix."</p>
+      </div>
+      <div class="p-actions">
+        <a href="https://spice-garden-5gd.pages.dev" target="_blank" class="btn-main">Live ↗</a>
+        <a href="mailto:parthpanchal.10000@gmail.com?subject=Spice%20Garden%20walkthrough" class="btn-ghost">Ask for a walkthrough ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2 — YUGEN FEATURED -->
+  <div class="feat-card reveal">
+    <span class="feat-badge">Featured — WeIntern Internship · Team of 5 · Team Lead</span>
+    <div class="feat-inner">
+      <div>
+        <h3 class="p-title">YUGEN</h3>
+        <p class="p-desc">
+          A clothing e-commerce platform on a microservice architecture, built during my paid remote full-stack internship at WeIntern (21 May – 28 Aug 2026). I led a team of 5 — set direction, split the work, and wrote the project documentation.
+        </p>
+        <p class="p-tech-note">
+          Docker, CI/CD, separate frontend and backend services, and a real database. I personally owned the database design: data schemas, SQL, backend schemas, and the backend code on top of them.
+        </p>
+        <div class="p-tags">
+          <span class="ptag">Microservices</span>
+          <span class="ptag">Docker</span>
+          <span class="ptag">CI/CD</span>
+          <span class="ptag">SQL</span>
+          <span class="ptag">Database Design</span>
+          <span class="ptag">Team Lead</span>
+        </div>
+        <div class="p-nums">
+          <div class="p-num"><strong>5</strong><span>Team Size</span></div>
+          <div class="p-num"><strong>3 months</strong><span>Internship</span></div>
+          <div class="p-num"><strong>Owner</strong><span>Database &amp; Backend Schemas</span></div>
+        </div>
+      </div>
+      <div class="p-actions">
+        <a href="https://clothing-ecommerce-five-pi.vercel.app" target="_blank" class="btn-main">Live Demo ↗</a>
+        <a href="https://github.com/khushi897920-lang/clothing-ecommerce" target="_blank" class="btn-ghost">GitHub ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3 — CommentASAP FEATURED -->
+  <div class="feat-card reveal">
+    <span class="feat-badge">Featured — VS Code Extension · Live on Marketplace</span>
     <div class="feat-inner">
       <div>
         <h3 class="p-title">CommentASAP</h3>
@@ -476,32 +552,31 @@
     </div>
   </div>
 
-  <!-- 2 — IdeaVerdict FEATURED -->
+  <!-- 4 — IdeaVerdict FEATURED -->
   <div class="feat-card reveal">
-    <span class="feat-badge">Featured — AI-First SaaS · Hackathon Build</span>
+    <span class="feat-badge">Featured — AI-First SaaS · 48-Hour Hackathon Build</span>
     <div class="feat-inner">
       <div>
         <h3 class="p-title">IdeaVerdict</h3>
         <p class="p-desc">
-          An AI-powered startup idea stress-tester and analytical validator built for Indian founders. Users submit raw startup configurations in plain language to receive brutal, investor-grade critique in 60 seconds across 6 framework dimensions, highlighting hard market truths, real competitor overlaps, and explicit point-failures instead of generic AI hype. Built in 48 hours for the OceanLab × CHARUSAT Hacks 2026.
+          An AI-powered startup idea validator built for Indian founders. Users submit raw startup ideas in plain language and get brutal, investor-grade critique in 60 seconds across 6 framework dimensions — hard market truths, real competitor overlaps, and explicit points of failure instead of generic AI hype. Built in 48 hours at OceanLab × CHARUSAT Hacks 2026, a national hackathon where I led the team. We didn't place — and I learned a lot under heavy competition.
         </p>
         <p class="p-tech-note">
-          Engineered a robust multi-factor evaluation engine based on the IVSM scoring framework with hard numerical override protocols for outlier analysis. Architected a fully responsive serverless stack utilizing React, Vite, and Tailwind CSS layered with Watermelon UI layouts. Integrated Supabase authentication and strict Row-Level Security policies tied to a serverless Vercel function layer communicating safely with the Gemini API via secure environment handshakes.
+          Engineered a multi-factor evaluation engine based on the IVSM scoring framework with hard numerical override protocols for outlier analysis. React, Vite, and Tailwind CSS on the front, Supabase authentication with strict Row-Level Security, and a serverless Vercel function layer talking to the Gemini API through secure environment handshakes.
         </p>
         <div class="p-tags">
           <span class="ptag">React</span>
           <span class="ptag">Vite</span>
           <span class="ptag">Tailwind CSS</span>
-          <span class="ptag">Supabase</span>
+          <span class="ptag">Supabase RLS</span>
           <span class="ptag">Gemini API</span>
           <span class="ptag">Vercel Serverless</span>
-          <span class="ptag">Watermelon UI</span>
-          <span class="ptag">Team Leader</span>
+          <span class="ptag">Team Lead</span>
         </div>
         <div class="p-nums">
           <div class="p-num"><strong>48 hrs</strong><span>Build Time</span></div>
           <div class="p-num"><strong>₹0</strong><span>Total Cost</span></div>
-          <div class="p-num"><strong>Hackathon Team</strong><span>Team Size</span></div>
+          <div class="p-num"><strong>Led</strong><span>Team Role</span></div>
           <div class="p-num"><strong>Gemini 2.5 Flash</strong><span>AI Core</span></div>
         </div>
         <p class="feat-quote">"Most startup ideas don't fail because founders are bad. They fail because nobody gave honest feedback early enough."</p>
@@ -513,47 +588,12 @@
     </div>
   </div>
 
-  <!-- 3 — MaxPrompt FEATURED -->
-  <div class="feat-card reveal">
-    <span class="feat-badge">Featured — AI Literacy Platform</span>
-    <div class="feat-inner">
-      <div>
-        <h3 class="p-title">MaxPrompt</h3>
-        <p class="p-desc">
-          A gamified AI literacy and prompt engineering platform. Users level up by solving real prompting challenges, earn Canvas API achievement certificates, and progress through a 7-day system that teaches them to <em>think</em> in prompts — not just read about it. Built from scratch in 16 hours because no existing resource gave actual hands-on feedback.
-        </p>
-        <p class="p-tech-note">
-          Engineered a Vercel serverless proxy to keep API keys secure. Integrated OpenRouter for model flexibility. Designed a live level-up detection engine, generating downloadable PNG certificates via Canvas API. Zero frameworks — pure HTML, CSS, and vanilla JS, with Vercel Analytics &amp; Supabase integration for user database.
-        </p>
-        <div class="p-tags">
-          <span class="ptag">HTML · CSS · JS</span>
-          <span class="ptag">OpenRouter API</span>
-          <span class="ptag">Vercel Serverless</span>
-          <span class="ptag">Canvas API</span>
-          <span class="ptag">Supabase</span>
-          <span class="ptag">Vercel Analytics</span>
-        </div>
-        <div class="p-nums">
-          <div class="p-num"><strong>16 hrs</strong><span>Build Time</span></div>
-          <div class="p-num"><strong>₹0</strong><span>Total Cost</span></div>
-          <div class="p-num"><strong>Solo</strong><span>Team Size</span></div>
-          <div class="p-num"><strong>100/100</strong><span>Vercel Score</span></div>
-        </div>
-        <p class="feat-quote">"Couldn't find a prompt engineering resource that actually gave feedback — so I built my own."</p>
-      </div>
-      <div class="p-actions">
-        <a href="https://maxprompt-blue.vercel.app" target="_blank" class="btn-main">Live Demo ↗</a>
-        <a href="https://github.com/PARTHPANCHAL3656" target="_blank" class="btn-ghost">GitHub ↗</a>
-      </div>
-    </div>
-  </div>
-
-  <!-- 4+5 — Grid cards -->
+  <!-- 5+6 — Grid cards -->
   <div class="p-grid">
     <div class="p-card reveal">
       <div class="p-card-badge">PWA · Installable · All Devices</div>
       <h3 class="p-title">Expense Tracker</h3>
-      <p class="p-desc">A fully functional PWA for daily expense tracking with Chart.js insights and 100% offline capability via Service Worker. Installable on any device. First project with genuine stakes — built for my mother, a real user with real expectations and zero tolerance for bad UX.</p>
+      <p class="p-desc">An installable PWA — downloadable straight from the website, behaves like a normal app on phone and desktop, works fully offline, with Chart.js spending insights. Built for my mother's daily use: a real user with real expectations and zero tolerance for bad UX.</p>
       <div class="p-tags">
         <span class="ptag">Vanilla JS</span>
         <span class="ptag">Chart.js</span>
@@ -563,20 +603,22 @@
       <p class="feat-quote">"Built for my mother. She doesn't care about the code — she cares that it works. That was the only spec."</p>
       <br/>
       <a href="https://parthpanchal3656.github.io/Expense-Tracker/" target="_blank" class="btn-ghost" style="display:inline-flex;margin-top:8px;">Live Demo ↗</a>
+      <a href="https://github.com/PARTHPANCHAL3656/Expense-Tracker" target="_blank" class="btn-ghost" style="display:inline-flex;margin-top:8px;margin-left:8px;">GitHub ↗</a>
     </div>
     <div class="p-card reveal reveal-d1">
-      <div class="p-card-badge">Dashboard · Productivity Tool</div>
-      <h3 class="p-title">Productivity Hub</h3>
-      <p class="p-desc">A full-featured personal dashboard — habits tracker, calendar, task manager, daily journal, Eisenhower matrix, focus timer. Everything to stay ruthlessly organised in a single vanilla JS app. Zero subscriptions, zero bloat.</p>
+      <div class="p-card-badge">AI Literacy · Prompt Engineering</div>
+      <h3 class="p-title">MaxPrompt</h3>
+      <p class="p-desc">A gamified prompt-engineering platform: users level up by solving real prompting challenges and earn downloadable Canvas API certificates. Built in 16 hours with pure HTML, CSS, and vanilla JS, a Vercel serverless proxy to keep API keys secure, OpenRouter for model flexibility, and Supabase for the user database.</p>
       <div class="p-tags">
         <span class="ptag">Vanilla JS</span>
-        <span class="ptag">Chart.js</span>
-        <span class="ptag">Local Storage</span>
-        <span class="ptag">PWA</span>
+        <span class="ptag">OpenRouter API</span>
+        <span class="ptag">Vercel Serverless</span>
+        <span class="ptag">Canvas API</span>
+        <span class="ptag">Supabase</span>
       </div>
-      <p class="feat-quote">"Proof that a single well-crafted prompt can build the tool you never had time to find."</p>
+      <p class="feat-quote">"Couldn't find a prompt engineering resource that actually gave feedback — so I built my own."</p>
       <br/>
-      <a href="https://productivityhub-1htw029.public.builtwithrocket.new" target="_blank" class="btn-ghost" style="display:inline-flex;margin-top:8px;">Live Demo ↗</a>
+      <a href="https://maxprompt-blue.vercel.app" target="_blank" class="btn-ghost" style="display:inline-flex;margin-top:8px;">Live Demo ↗</a>
     </div>
   </div>
 </section>
@@ -587,39 +629,39 @@
   <h2 class="s-heading reveal">Skills &amp; Stack.</h2>
   <div class="stack-wrap reveal">
     <div class="sk-col">
-      <h3>Frontend Dev</h3>
+      <h3>Frontend</h3>
       <ul class="sk-list">
         <li class="sk-item"><span class="sk-name">HTML5 / CSS3</span><span class="sk-lvl lv-pro">Proficient</span></li>
-        <li class="sk-item"><span class="sk-name">Vanilla JavaScript</span><span class="sk-lvl lv-mid">Intermediate</span></li>
+        <li class="sk-item"><span class="sk-name">JavaScript</span><span class="sk-lvl lv-mid">Intermediate</span></li>
         <li class="sk-item"><span class="sk-name">TypeScript</span><span class="sk-lvl lv-mid">Intermediate</span></li>
-        <li class="sk-item"><span class="sk-name">UI / UX Design</span><span class="sk-lvl lv-mid">Intermediate</span></li>
-        <li class="sk-item"><span class="sk-name">Progressive Web Apps</span><span class="sk-lvl lv-mid">Intermediate</span></li>
-        <li class="sk-item"><span class="sk-name">React.js</span><span class="sk-lvl lv-new">Learning</span></li>
+        <li class="sk-item"><span class="sk-name">React</span><span class="sk-lvl lv-mid">Intermediate</span></li>
+        <li class="sk-item"><span class="sk-name">Tailwind CSS</span><span class="sk-lvl lv-mid">Intermediate</span></li>
+        <li class="sk-item"><span class="sk-name">PWAs</span><span class="sk-lvl lv-mid">Intermediate</span></li>
         <li class="sk-item"><span class="sk-name">Next.js</span><span class="sk-lvl lv-new">Learning</span></li>
       </ul>
     </div>
     <div class="sk-col">
-      <h3>AI / API Systems</h3>
+      <h3>Backend &amp; Data</h3>
       <ul class="sk-list">
-        <li class="sk-item"><span class="sk-name">Prompt Engineering</span><span class="sk-lvl lv-pro">Proficient</span></li>
-        <li class="sk-item"><span class="sk-name">OpenRouter API</span><span class="sk-lvl lv-pro">Proficient</span></li>
-        <li class="sk-item"><span class="sk-name">VS Code Extension Dev</span><span class="sk-lvl lv-mid">Intermediate</span></li>
-        <li class="sk-item"><span class="sk-name">Vercel Serverless</span><span class="sk-lvl lv-mid">Intermediate</span></li>
-        <li class="sk-item"><span class="sk-name">Supabase Auth &amp; DB</span><span class="sk-lvl lv-mid">Intermediate</span></li>
-        <li class="sk-item"><span class="sk-name">MCP Servers</span><span class="sk-lvl lv-new">Learning</span></li>
-        <li class="sk-item"><span class="sk-name">Google Cloud (GCP)</span><span class="sk-lvl lv-new">Learning</span></li>
+        <li class="sk-item"><span class="sk-name">Node.js / Express</span><span class="sk-lvl lv-mid">Intermediate</span></li>
+        <li class="sk-item"><span class="sk-name">REST APIs</span><span class="sk-lvl lv-mid">Intermediate</span></li>
+        <li class="sk-item"><span class="sk-name">Socket.IO (Real-Time)</span><span class="sk-lvl lv-mid">Intermediate</span></li>
+        <li class="sk-item"><span class="sk-name">MongoDB</span><span class="sk-lvl lv-mid">Intermediate</span></li>
+        <li class="sk-item"><span class="sk-name">SQL &amp; Schema Design</span><span class="sk-lvl lv-mid">Intermediate</span></li>
+        <li class="sk-item"><span class="sk-name">Supabase (Auth, RLS)</span><span class="sk-lvl lv-mid">Intermediate</span></li>
+        <li class="sk-item"><span class="sk-name">RBAC &amp; Token Auth</span><span class="sk-lvl lv-mid">Intermediate</span></li>
       </ul>
     </div>
     <div class="sk-col">
-      <h3>Tools &amp; Craft</h3>
+      <h3>DevOps, Testing &amp; AI</h3>
       <ul class="sk-list">
-        <li class="sk-item"><span class="sk-name">Claude</span><span class="sk-lvl lv-pro">Proficient</span></li>
         <li class="sk-item"><span class="sk-name">Git / GitHub</span><span class="sk-lvl lv-pro">Proficient</span></li>
-        <li class="sk-item"><span class="sk-name">Technical Writing</span><span class="sk-lvl lv-pro">Proficient</span></li>
-        <li class="sk-item"><span class="sk-name">LinkedIn Content</span><span class="sk-lvl lv-pro">Proficient</span></li>
-        <li class="sk-item"><span class="sk-name">Vercel Deploy</span><span class="sk-lvl lv-pro">Proficient</span></li>
-        <li class="sk-item"><span class="sk-name">OpenCode</span><span class="sk-lvl lv-mid">Intermediate</span></li>
-        <li class="sk-item"><span class="sk-name">REST APIs</span><span class="sk-lvl lv-new">Learning</span></li>
+        <li class="sk-item"><span class="sk-name">Docker &amp; CI/CD</span><span class="sk-lvl lv-mid">Intermediate</span></li>
+        <li class="sk-item"><span class="sk-name">Locust Load Testing</span><span class="sk-lvl lv-mid">Intermediate</span></li>
+        <li class="sk-item"><span class="sk-name">Vercel · Render · Cloudflare Pages</span><span class="sk-lvl lv-pro">Proficient</span></li>
+        <li class="sk-item"><span class="sk-name">LLM APIs · Prompt Engineering</span><span class="sk-lvl lv-pro">Proficient</span></li>
+        <li class="sk-item"><span class="sk-name">MCP</span><span class="sk-lvl lv-new">Learning</span></li>
+        <li class="sk-item"><span class="sk-name">Local 4-bit Quantised LLMs</span><span class="sk-lvl lv-mid">Intermediate</span></li>
       </ul>
     </div>
   </div>
@@ -631,9 +673,51 @@
   <h2 class="s-heading reveal">Certificates.</h2>
   <div class="cert-grid">
 
-    <!-- 01 MCP -->
-    <div class="cert-card reveal" onclick="openCert('Introduction to MCP — Anthropic','Introduction to MCP - Certificate.pdf')">
-      <span class="cert-num">01 / 05</span>
+    <!-- 01 KPGU -->
+    <div class="cert-card reveal " onclick="openCert('India Space Week 2026 — 1st Prize, AI','AI_cert_1st_prize_KPGU.pdf')">
+      <span class="cert-num">01 / 08</span>
+      <div class="cert-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+      </div>
+      <div class="cert-info">
+        <span class="cert-name">1st Prize — India Space Week 2026 (AI)</span>
+        <span class="cert-issuer">KPGU</span>
+      </div>
+      <p class="cert-desc">Won 1st prize in the AI category (13 Aug 2026) with a plant disease detector: diagnose a crop from a single leaf photo, trained on 80,000 leaf images across 40 major Indian crops.</p>
+      <span class="cert-open">View Certificate</span>
+    </div>
+
+    <!-- 02 Underrated Coder -->
+    <div class="cert-card reveal reveal-d1" onclick="openCert('Full Stack Web Dev + AI Integration — Underrated Coder','Certificate-fullstack_UC.pdf')">
+      <span class="cert-num">02 / 08</span>
+      <div class="cert-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="9" y1="12" x2="15" y2="12"/><line x1="9" y1="16" x2="13" y2="16"/></svg>
+      </div>
+      <div class="cert-info">
+        <span class="cert-name">Full Stack Web Dev + AI Integration</span>
+        <span class="cert-issuer">Underrated Coder</span>
+      </div>
+      <p class="cert-desc">3-month live cohort (Batch 11, Aug – Nov 2026) with 1-to-1 guidance from an Adobe SDE: HTML, CSS, Tailwind, JavaScript, React, Node.js and Next.js. Cert ID UC-FUL-U1CUDO.</p>
+      <span class="cert-open">View Certificate</span>
+    </div>
+
+    <!-- 03 WeIntern Pvt. Ltd. -->
+    <div class="cert-card reveal reveal-d2" onclick="openCert('Full Stack Web Developer Internship — WeIntern','WeIntern_Certificate.pdf')">
+      <span class="cert-num">03 / 08</span>
+      <div class="cert-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg>
+      </div>
+      <div class="cert-info">
+        <span class="cert-name">Full Stack Web Developer Internship</span>
+        <span class="cert-issuer">WeIntern Pvt. Ltd.</span>
+      </div>
+      <p class="cert-desc">Paid remote internship (21 May – 28 Aug 2026). Led a team of 5 on YUGEN, a Dockerised microservices e-commerce platform, and owned its database design. Cert ID WI-TRN-2026-0528-001.</p>
+      <span class="cert-open">View Certificate</span>
+    </div>
+
+    <!-- 04 Anthropic -->
+    <div class="cert-card reveal " onclick="openCert('Introduction to MCP — Anthropic','Introduction to MCP - Certificate.pdf')">
+      <span class="cert-num">04 / 08</span>
       <div class="cert-icon">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="9" y1="12" x2="15" y2="12"/><line x1="9" y1="16" x2="13" y2="16"/></svg>
       </div>
@@ -645,9 +729,9 @@
       <span class="cert-open">View Certificate</span>
     </div>
 
-    <!-- 02 IBM -->
+    <!-- 05 IBM SkillsBuild -->
     <div class="cert-card reveal reveal-d1" onclick="openCert('AI Agents Workshop — IBM SkillsBuild','Completion Certificate _ SkillsBuild.pdf')">
-      <span class="cert-num">02 / 05</span>
+      <span class="cert-num">05 / 08</span>
       <div class="cert-icon">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="9" y1="12" x2="15" y2="12"/><line x1="9" y1="16" x2="13" y2="16"/></svg>
       </div>
@@ -659,9 +743,9 @@
       <span class="cert-open">View Certificate</span>
     </div>
 
-    <!-- 03 Outskill -->
+    <!-- 06 Outskill -->
     <div class="cert-card reveal reveal-d2" onclick="openCert('AI & Future Skills Workshop — Outskill','Parth_Panchal_Certificate-Outskill.pdf')">
-      <span class="cert-num">03 / 05</span>
+      <span class="cert-num">06 / 08</span>
       <div class="cert-icon">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="9" y1="12" x2="15" y2="12"/><line x1="9" y1="16" x2="13" y2="16"/></svg>
       </div>
@@ -673,9 +757,9 @@
       <span class="cert-open">View Certificate</span>
     </div>
 
-    <!-- 04 GFG × Google -->
-    <div class="cert-card reveal" onclick="openCert('Agentic AI on Google Cloud — GFG × Google','Google X GFG Certificate.pdf')">
-      <span class="cert-num">04 / 05</span>
+    <!-- 07 GFG × Google -->
+    <div class="cert-card reveal " onclick="openCert('Agentic AI on Google Cloud — GFG × Google','Google X GFG Certificate.pdf')">
+      <span class="cert-num">07 / 08</span>
       <div class="cert-icon">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
       </div>
@@ -687,9 +771,9 @@
       <span class="cert-open">View Certificate</span>
     </div>
 
-    <!-- 05 CHARUSAT Hackathon -->
+    <!-- 08 CHARUSAT -->
     <div class="cert-card reveal reveal-d1" onclick="openCert('48-Hour Hackathon — CHARUSAT','Hackathon Certificate.pdf')">
-      <span class="cert-num">05 / 05</span>
+      <span class="cert-num">08 / 08</span>
       <div class="cert-icon">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
       </div>
@@ -697,10 +781,11 @@
         <span class="cert-name">48-Hour Hackathon</span>
         <span class="cert-issuer">CHARUSAT</span>
       </div>
-      <p class="cert-desc">Led a team during a 48-hour hackathon, coordinating product design, AI integration, pitching, and rapid execution under deadlines.</p>
+      <p class="cert-desc">Led a team during OceanLab × CHARUSAT Hacks 2026, a national 48-hour hackathon — product design, AI integration, pitching, and rapid execution under deadlines.</p>
       <span class="cert-open">View Certificate</span>
     </div>
 
+    <div class="cert-filler" aria-hidden="true"></div>
   </div>
 </section>
 
@@ -731,7 +816,7 @@
         <li>Collaborations &amp; hackathons</li>
         <li>AI projects &amp; automations</li>
         <li>Feedback &amp; honest debates</li>
-        <li>Freelance frontend work</li>
+        <li>Freelance full-stack work</li>
       </ul>
       <div class="s-links">
         <a href="https://www.linkedin.com/in/parth-panchal-a3a309366/" target="_blank" class="s-btn">
@@ -844,10 +929,10 @@
   }
 
   /* ── CERT MODAL — direct raw GitHub URL, native iframe, no Google Docs proxy ──
-     Chrome/Edge render PDFs natively in iframes.
+     Chrome/Edge render PDFs natively in iframes (same-origin now, so the PDF content-type is correct).
      Firefox & Safari fall back to an "Open in Tab" prompt.
      The modal opens instantly — no proxy round-trip.                              */
-  const BASE = 'https://raw.githubusercontent.com/PARTHPANCHAL3656/portfolio/main/';
+  const BASE = './'; // PDFs live in the repo root, served from the same origin as the site
 
   function openCert(title, file){
     const url = BASE + encodeURIComponent(file);
