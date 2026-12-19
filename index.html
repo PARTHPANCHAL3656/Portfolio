@@ -213,6 +213,15 @@
     .cert-fallback { flex:1; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:16px; padding:40px; text-align:center; }
     .cert-fallback p { font-family:'Manrope',sans-serif; font-size:13px; color:var(--muted-2); line-height:1.7; }
 
+    /* CV */
+    .bio-cta { display:flex; gap:12px; flex-wrap:wrap; margin-top:36px; }
+    .cv-card { display:grid; grid-template-columns:1fr auto; gap:52px; align-items:center; border:1px solid var(--border); background:var(--surface); padding:48px 52px; transition:border-color .3s,box-shadow .3s,transform .3s; }
+    .cv-card:hover { border-color:var(--border-2); box-shadow:8px 8px 0px var(--accent); transform:translate(-3px,-3px); }
+    .cv-file { font-family:'JetBrains Mono',monospace; font-size:10px; font-weight:500; letter-spacing:0.14em; text-transform:uppercase; color:var(--accent); display:block; margin-bottom:18px; }
+    .cv-text { font-family:'Lora',serif; font-size:15px; line-height:1.85; color:var(--muted-2); max-width:620px; }
+    @media(max-width:900px){ .cv-card{ grid-template-columns:1fr; gap:32px; padding:40px 32px; } }
+    @media(max-width:640px){ .cv-card{ padding:28px 20px; } .bio-cta .btn-main,.bio-cta .btn-ghost{ width:100%; } }
+
     /* CONTACT */
     #contact { padding:116px 52px; border-top:1px solid var(--border); }
     .contact-bg-text { font-family:'Playfair Display',serif; font-size:clamp(80px,14vw,180px); font-weight:900; color:transparent; -webkit-text-stroke:1px rgba(255,255,255,0.02); line-height:1; margin-bottom:60px; letter-spacing:-0.04em; pointer-events:none; user-select:none; }
@@ -327,6 +336,7 @@
     <li><a href="#projects">Work</a></li>
     <li><a href="#stack">Stack</a></li>
     <li><a href="#certs">Certs</a></li>
+    <li><a href="#resume">CV</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
 </nav>
@@ -385,6 +395,10 @@
       <blockquote class="bio-blockquote">"I became a builder instead of becoming a user."</blockquote>
       <p>Anti-gatekeeping by default. If I figured something out, I share it — no preamble, no padding, just the raw thing. That's how ecosystems actually grow.</p>
       <p>After school, I worked on myself too: became an extrovert, prioritized communication, read books, hit the gym. <strong>Soft skills aren't secondary — they're the multiplier.</strong> The degree is context, not the destination. The real curriculum is what I ship between semesters.</p>
+      <div class="bio-cta">
+        <a href="Parth_Panchal_CV.pdf" download="Parth_Panchal_CV.pdf" class="btn-main">Download CV ↓</a>
+        <a href="#resume" class="btn-ghost">View Resume ↓</a>
+      </div>
     </div>
     <div class="bio-right reveal reveal-d1">
       <div class="bio-block">
@@ -582,7 +596,7 @@
         <p class="feat-quote">"Most startup ideas don't fail because founders are bad. They fail because nobody gave honest feedback early enough."</p>
       </div>
       <div class="p-actions">
-        <a href="https://vistaraz.in" target="_blank" class="btn-main">Live Demo ↗</a>
+        <a href="https://idea-verdict.vercel.app" target="_blank" class="btn-main">Live Demo ↗</a>
         <a href="https://github.com/PARTHPANCHAL3656/IdeaVerdict" target="_blank" class="btn-ghost">GitHub ↗</a>
       </div>
     </div>
@@ -632,11 +646,11 @@
       <h3>Frontend</h3>
       <ul class="sk-list">
         <li class="sk-item"><span class="sk-name">HTML5 / CSS3</span><span class="sk-lvl lv-pro">Proficient</span></li>
-        <li class="sk-item"><span class="sk-name">JavaScript</span><span class="sk-lvl lv-mid">Proficient</span></li>
-        <li class="sk-item"><span class="sk-name">React</span><span class="sk-lvl lv-mid">Proficient</span>Proficient</li>
-        <li class="sk-item"><span class="sk-name">Tailwind CSS</span><span class="sk-lvl lv-mid">Proficient</span></li>
-        <li class="sk-item"><span class="sk-name">Vercel/ Cloudflare Pages</span><span class="sk-lvl lv-mid">Proficient</span></li>
-        <li class="sk-item"><span class="sk-name">Node.js</span><span class="sk-lvl lv-new">Intermediate</span></li>
+        <li class="sk-item"><span class="sk-name">JavaScript</span><span class="sk-lvl lv-pro">Proficient</span></li>
+        <li class="sk-item"><span class="sk-name">React</span><span class="sk-lvl lv-pro">Proficient</span></li>
+        <li class="sk-item"><span class="sk-name">Tailwind CSS</span><span class="sk-lvl lv-pro">Proficient</span></li>
+        <li class="sk-item"><span class="sk-name">Vercel / Cloudflare Pages</span><span class="sk-lvl lv-pro">Proficient</span></li>
+        <li class="sk-item"><span class="sk-name">Node.js</span><span class="sk-lvl lv-mid">Intermediate</span></li>
         <li class="sk-item"><span class="sk-name">Next.js</span><span class="sk-lvl lv-mid">Intermediate</span></li>
       </ul>
     </div>
@@ -644,7 +658,7 @@
       <h3>Backend &amp; Data</h3>
       <ul class="sk-list">
         <li class="sk-item"><span class="sk-name">Render</span><span class="sk-lvl lv-pro">Proficient</span></li>
-        <li class="sk-item"><span class="sk-name">MongoDB</span><span class="sk-lvl lv-mid">Proficient</span></li>
+        <li class="sk-item"><span class="sk-name">MongoDB</span><span class="sk-lvl lv-pro">Proficient</span></li>
         <li class="sk-item"><span class="sk-name">Express</span><span class="sk-lvl lv-mid">Intermediate</span></li>
         <li class="sk-item"><span class="sk-name">REST APIs</span><span class="sk-lvl lv-mid">Intermediate</span></li>
         <li class="sk-item"><span class="sk-name">Socket.IO (Real-Time)</span><span class="sk-lvl lv-mid">Intermediate</span></li> 
@@ -660,8 +674,8 @@
         <li class="sk-item"><span class="sk-name">Locust Load Testing</span><span class="sk-lvl lv-mid">Intermediate</span></li>
         <li class="sk-item"><span class="sk-name">RBAC &amp; Token Auth</span><span class="sk-lvl lv-mid">Intermediate</span></li>
         <li class="sk-item"><span class="sk-name">Local 4-bit Quantised LLMs</span><span class="sk-lvl lv-mid">Intermediate</span></li>
-        <li class="sk-item"><span class="sk-name">JAVA </span><span class="sk-lvl lv-new">Learning</span></li>
-        <li class="sk-item"><span class="sk-name">Docker &amp; CI/CD</span><span class="sk-lvl lv-mid">Learning</span></li>
+        <li class="sk-item"><span class="sk-name">Java</span><span class="sk-lvl lv-new">Learning</span></li>
+        <li class="sk-item"><span class="sk-name">Docker &amp; CI/CD</span><span class="sk-lvl lv-new">Learning</span></li>
       </ul>
     </div>
   </div>
@@ -806,6 +820,22 @@
     </div>
   </div>
 </div>
+
+<!-- RESUME -->
+<section id="resume" class="section-wrap">
+  <div class="s-marker"><span class="sym">§ 05</span> · Resume</div>
+  <h2 class="s-heading reveal">My CV.</h2>
+  <div class="cv-card reveal">
+    <div class="cv-info">
+      <span class="cv-file">Parth_Panchal_CV.pdf · 1 page · Updated Dec 2026</span>
+      <p class="cv-text">Full-stack developer with real-time systems, backend and database depth, and AI integration. Spice Garden (live POS for a real restaurant), YUGEN (Dockerised microservices, team of 5), CommentASAP (VS Code Marketplace), 1st Prize at India Space Week 2026.</p>
+    </div>
+    <div class="p-actions">
+      <a href="Parth_Panchal_CV.pdf" download="Parth_Panchal_CV.pdf" class="btn-main">Download PDF ↓</a>
+      <a href="Parth_Panchal_CV.pdf" target="_blank" rel="noopener" class="btn-ghost">Open in Tab ↗</a>
+    </div>
+  </div>
+</section>
 
 <!-- CONTACT -->
 <section id="contact">
